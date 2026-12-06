@@ -1,7 +1,7 @@
 {
   "name": "ai-command-center",
   "productName": "AI Command Center",
-  "version": "0.9.1",
+  "version": "0.9.2",
   "description": "Centro de mando local para IAs, agentes y proyectos (Windows, macOS y Linux)",
   "author": "Hredo",
   "license": "MIT",

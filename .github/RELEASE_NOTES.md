@@ -18,6 +18,15 @@ Cada paquete se instaló y se probó en GitHub Actions antes de publicarse · *E
 
 ---
 
+## 🔒 Novedades en 0.9.2 · What's new in 0.9.2
+
+| Español | English |
+|---|---|
+| **Mantenimiento, sin funciones nuevas.** La app funciona igual que la 0.9.1. | **Maintenance, no new features.** The app works just like 0.9.1. |
+| **Seguridad.** Cerradas las 22 alertas de Dependabot de las herramientas de empaquetado: `tar` 8, `cross-spawn` 7.1 (una era crítica), `glob` 14 y `minimatch` 11.0.10, con `@electron/asar` 4 y `@electron/universal` 3. `pnpm audit` sin avisos. | **Security.** The 22 Dependabot alerts in the packaging tools are closed: `tar` 8, `cross-spawn` 7.1 (one was critical), `glob` 14 and `minimatch` 11.0.10, with `@electron/asar` 4 and `@electron/universal` 3. `pnpm audit` is clean. |
+
+---
+
 ## 🔧 Novedades en 0.9.1 · What's new in 0.9.1
 
 | Español | English |
@@ -134,8 +143,8 @@ instala el perfil de AppArmor que lo permite.
 
 | Sistema | Orden |
 |---|---|
-| Windows | `Get-FileHash '.\AI-Command-Center-Setup-0.9.1.exe' -Algorithm SHA256` |
-| macOS | `shasum -a 256 AI-Command-Center-0.9.1-mac-arm64.dmg` |
+| Windows | `Get-FileHash '.\AI-Command-Center-Setup-0.9.2.exe' -Algorithm SHA256` |
+| macOS | `shasum -a 256 AI-Command-Center-0.9.2-mac-arm64.dmg` |
 | Linux | `sha256sum -c SHA256SUMS.txt --ignore-missing` |
 
 Tiene que coincidir con la línea correspondiente de `SHA256SUMS.txt`. Si no coincide, no
@@ -194,8 +203,8 @@ the `.deb`: the AppImage starts there without Chromium's isolation, because only
 
 | System | Command |
 |---|---|
-| Windows | `Get-FileHash '.\AI-Command-Center-Setup-0.9.1.exe' -Algorithm SHA256` |
-| macOS | `shasum -a 256 AI-Command-Center-0.9.1-mac-arm64.dmg` |
+| Windows | `Get-FileHash '.\AI-Command-Center-Setup-0.9.2.exe' -Algorithm SHA256` |
+| macOS | `shasum -a 256 AI-Command-Center-0.9.2-mac-arm64.dmg` |
 | Linux | `sha256sum -c SHA256SUMS.txt --ignore-missing` |
 
 It must match the corresponding line in `SHA256SUMS.txt`. If it doesn't, don't run it.
