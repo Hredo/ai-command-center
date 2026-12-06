@@ -16,4 +16,16 @@ overrides:
   "hono@<4.13.16": ^4.13.16
   "@hono/node-server@>=2.0.0 <2.1.6": ^2.1.6
   "qs@>=6.7.0 <6.16.1": ^6.16.1
-  "minimatch@>=7.0.0 <11.0.1": ^11.0.1
+  "minimatch@>=7.0.0 <11.0.10": ^11.0.10
+  # Dependabot (dic 2026): electron-builder 26 sigue en tar 7 y @electron/asar 3
+  # (que arrastra glob 7). tar 8 mantiene create/extract; asar 4 y universal 3
+  # son ESM, pero app-builder-lib los carga con import() y electron-winstaller
+  # sólo usa extractFile. Es lo mismo que ya trae electron-builder 27.
+  "tar@<8.0.2": ^8.1.3
+  "cross-spawn@<7.1.1": ^7.1.1
+  "@electron/asar": ^4.3.4
+  "@electron/universal": ^3.0.6
+  # Lo único que queda en glob 7 es rimraf 2 (temp ← electron-winstaller, sólo
+  # para Squirrel). Sin comodines en la ruta no llama a glob() y hasMagic/sync
+  # siguen existiendo en glob 14.
+  "glob@<14.0.6": ^14.0.6
